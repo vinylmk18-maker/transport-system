@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Ride Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>AI Smart Ride</h1>
+<p>Book rides smarter with AI</p>
+
+<select id="language">
+<option>English</option>
+<option>Swahili</option>
+<option>French</option>
+<option>Spanish</option>
+</select>
+
+</header>
+
+<!-- BOOK RIDE -->
+<section class="card">
+
+<h2>Book Ride</h2>
+
+<label>Pickup</label>
+<input id="pickup" placeholder="Enter pickup">
+
+<label>Destination</label>
+<input id="destination" placeholder="Enter destination">
+
+<label>Vehicle Type</label>
+<select id="vehicle">
+<option>UberX</option>
+<option>UberXL</option>
+<option>Bike</option>
+<option>Electric</option>
+</select>
+
+<label>Preferred Driver</label>
+<select id="driver">
+<option>No Preference</option>
+<option>Driver James</option>
+<option>Driver Aisha</option>
+<option>Driver Daniel</option>
+</select>
+
+<label>Schedule Ride</label>
+<input type="datetime-local" id="schedule">
+
+<button onclick="estimateFare()">Estimate Fare</button>
+<button onclick="bookRide()">Book Ride</button>
+
+</section>
+
+
+<!-- FARE SECTION -->
+<section class="card">
+
+<h2>Estimated Fare</h2>
+
+<p id="fare">KES 0</p>
+
+</section>
+
+
+<!-- PAYMENT -->
+<section class="card">
+
+<h2>Payment</h2>
+
+<select id="paymentMethod">
+<option>Mpesa</option>
+<option>Credit Card</option>
+<option>Wallet</option>
+</select>
+
+<button onclick="payRide()">Pay Ride</button>
+
+<p id="paymentStatus"></p>
+
+</section>
+
+
+<!-- CANCEL RIDE -->
+<section class="card">
+
+<h2>Cancel Ride</h2>
+
+<button onclick="cancelRide()">Cancel Current Ride</button>
+
+<p id="cancelStatus"></p>
+
+</section>
+
+
+<!-- PREVIOUS RIDES -->
+<section class="card">
+
+<h2>Previous Rides</h2>
+
+<ul id="rideHistory"></ul>
+
+</section>
+
+
+<!-- REVIEW -->
+<section class="card">
+
+<h2>Give Review</h2>
+
+<label>Driver Rating</label>
+<input type="number" min="1" max="5" id="rating">
+
+<label>Comment</label>
+<textarea id="reviewText"></textarea>
+
+<button onclick="submitReview()">Submit Review</button>
+
+<p id="reviewStatus"></p>
+
+</section>
+
+
+<!-- AI ASSISTANT -->
+<section class="card">
+
+<h2>AI Assistant</h2>
+
+<input id="aiInput" placeholder="Ask AI about rides...">
+
+<button onclick="aiAssistant()">Ask AI</button>
+
+<p id="aiResponse"></p>
+
+</section>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
